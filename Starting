@@ -1,0 +1,7 @@
+echo "# arvig-sf-devops-001-RollbackOpt" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/BrunoMachadoPalladin/arvig-sf-devops-001-RollbackOpt.git
+git push -u origin main
